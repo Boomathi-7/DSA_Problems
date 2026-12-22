@@ -1,3 +1,30 @@
+class SecondLargest{
+    public static void main(String[] args){
+        int[] arr = {3, 10, 10, 5, 6};
+        int max = arr[0];
+        int second = Integer.MIN_VALUE;
+        for (int i = 0; i < arr.length; i++){
+            if (arr[i] > max){
+                second = max;
+                max = arr[i];
+            }
+            else if (arr[i] > second && arr[i] != max){
+                second = arr[i];
+            }
+        }
+        if (second == Integer.MIN_VALUE){
+            System.out.println("Not Exist");
+        }
+        else{
+            System.out.println(second);
+        }
+    }
+}
+
+
+
+
+
 import java.util.*;
 class Main{
     public static void readArray(int arr[], int n, Scanner scan){
